@@ -108,7 +108,7 @@ elmat |>
     shadow = T,
     shadow_darkness = 0.5,
     background = "white",
-    windowsize = c(w/2, h/2),
+    windowsize = c(w, h),
     zoom = .75,
     phi = 88,
     theta = 0
